@@ -1,0 +1,12 @@
+{
+  "name": "@imagine/server",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@imagine/shared": "*",
+    "@imagine/comfy-adapter": "*",
+    "express": "^5.2.1",
+    "socket.io": "^4.8.1",
+    "zod": "^4.2.0"
+  }
+}

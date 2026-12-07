@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+storage/*
+!storage/.gitkeep
+playwright-report/
+test-results/
+.tools/
+*.safetensors
+*.ckpt
+*.pth
+*.sqlite*
+*.log
